@@ -54,6 +54,28 @@ func main()  {
 
 	//go type inference happens at compile time, not runtime.
 
+	//Type conversion 
+	// var a int = 10
+	// var b float64 = 5.8
+	
+
+	//Operators
+	c:=10
+	d:=5
+
+	fmt.Println("Operators")
+	fmt.Println(c+d)
+	fmt.Println(d-c)
+	fmt.Println(c*d)
+	fmt.Println(c/d)
+	fmt.Println(c!=d)
+	fmt.Println(d == c)
+	fmt.Println(d > c)
+	fmt.Println(c < d)
+
+	
+
+
 
 
 	
