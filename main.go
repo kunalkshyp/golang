@@ -2,14 +2,26 @@ package main
 
 import (
 	"fmt"
-	"kunal/understandingPackages/student"
+	// "kunal/understandingPackages/student"
 
-	"github.com/google/uuid"
+	// "github.com/google/uuid"
 )
 
 func main()  {
 
-	id := uuid.New()
-	fmt.Println("Generated id:", id)
-	student.DisplayStudent()
+	// id := uuid.New()
+	// fmt.Println("Generated id:", id)
+	// student.DisplayStudent()
+
+// 	var age, marks int = 19,95;
+// 	fmt.Println("My age is:", age ,"My marks are:", marks)
+
+	var(
+		name string = "Kunal Kashyap"
+		age int = 19
+		sgpa float32 = 8.6
+	)
+	fmt.Println("My name is:", name, " ", "My sgpa in 3rd sem is:" ,sgpa ," ", "while I am just",age)
+
+	
 }
