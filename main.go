@@ -36,6 +36,25 @@ func main()  {
 	const sem = 4
 	// sem = 5 // ERROR
 
-	fmt.Print(sem) 
+	// fmt.Print(sem) 
+
+	//Zero value
+	var resource int
+
+	
+	fmt.Println(resource)
+	resource++
+	fmt.Println(resource)
+
+
+	//Type inference
+	fmt.Printf("%T\n",age)
+	fmt.Printf("%T\n",name)
+	fmt.Printf("%T\n",resource)
+
+	//go type inference happens at compile time, not runtime.
+
+
+
 	
 }
