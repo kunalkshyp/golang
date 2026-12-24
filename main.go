@@ -16,12 +16,26 @@ func main()  {
 // 	var age, marks int = 19,95;
 // 	fmt.Println("My age is:", age ,"My marks are:", marks)
 
-	var(
-		name string = "Kunal Kashyap"
-		age int = 19
-		sgpa float32 = 8.6
-	)
-	fmt.Println("My name is:", name, " ", "My sgpa in 3rd sem is:" ,sgpa ," ", "while I am just",age)
+	// var(
+	// 	name string = "Kunal Kashyap"
+	// 	age int = 19
+	// 	sgpa float32 = 8.6
+	// )
+	// fmt.Println("My name is:", name, " ", "My sgpa in 3rd sem is:" ,sgpa ," ", "while I am just",age)
 
+
+	age := 19
+	name := "Kunal"
+
+	age = 20
+
+	fmt.Println(age, name)
+
+
+	//A constant is a value that cannot be changed after declaration.
+	const sem = 4
+	// sem = 5 // ERROR
+
+	fmt.Print(sem) 
 	
 }
