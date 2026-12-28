@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"strings"
+	
 )
 
 func main()  {
@@ -11,10 +11,16 @@ func main()  {
 	// fmt.Println(strings.ContainsAny(name,"A"))
 	// fmt.Println(strings.ToTitle(name))
 
-	s:= "		hello 		go!		"
-	fmt.Println(strings.TrimSpace(s))
-	fmt.Println(strings.Trim(s,"	"))
-	fmt.Println(strings.TrimPrefix("Golang","Go"))
-	fmt.Println(strings.TrimSuffix("Golang", "lang"))
+	// s:= "		hello 		go!		"
+	// fmt.Println(strings.TrimSpace(s))
+	// fmt.Println(strings.Trim(s,"	"))
+	// fmt.Println(strings.TrimPrefix("Golang","Go"))
+	// fmt.Println(strings.TrimSuffix("Golang", "lang"))
+
+
+	for i:=0 ; i < 50 ; i++ {
+		fmt.Println(i)
+	}
+	
 
 }
