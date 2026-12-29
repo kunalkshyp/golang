@@ -6,16 +6,7 @@ import (
 )
 
 func main()  {
-	// name := "KUNAL KASHYAP"
-	// fmt.Println(strings.ToLower(name))
-	// fmt.Println(strings.ContainsAny(name,"A"))
-	// fmt.Println(strings.ToTitle(name))
-
-	// s:= "		hello 		go!		"
-	// fmt.Println(strings.TrimSpace(s))
-	// fmt.Println(strings.Trim(s,"	"))
-	// fmt.Println(strings.TrimPrefix("Golang","Go"))
-	// fmt.Println(strings.TrimSuffix("Golang", "lang"))
+	
 
 	//For Loop
 	for i:=0 ; i < 50 ; i++ {
